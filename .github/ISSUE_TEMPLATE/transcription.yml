@@ -39,7 +39,7 @@ body:
     attributes:
       label: License
       options:
-        - label: Je comprends que cette discussion est publique et libre de droit. Confer le [fichier de license](blob/main/LICENSE).
+        - label: Je comprends que cette discussion est publique et libre de droit. Confer le [fichier de license](https://github.com/gabrielfougeron/Corrections-Lettres-MM-JM/blob/main/LICENSE).
           required: true
 
   - type: checkboxes
@@ -47,7 +47,7 @@ body:
     attributes:
       label: Règles de transcription
       options:
-        - label: J'ai pris connaissance des [règles de transcription](blob/main/TRANSCRIPTION_RULES.md)
+        - label: J'ai pris connaissance des [règles de transcription](https://github.com/gabrielfougeron/Corrections-Lettres-MM-JM/blob/main/TRANSCRIPTION_RULES.md)
           required: true
 
   - type: checkboxes
